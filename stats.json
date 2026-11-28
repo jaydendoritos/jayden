@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-28T12:16:17Z",
+  "updatedAt": "2026-11-28T20:20:55Z",
   "discord": {
-    "memberCount": 18595,
-    "onlineCount": 3992,
-    "updatedAt": "2026-11-28T12:16:17Z"
+    "memberCount": 18589,
+    "onlineCount": 5465,
+    "updatedAt": "2026-11-28T20:20:55Z"
   },
   "games": {
     "123720558354386": {
       "universeId": 10765012427,
       "name": "[Pt. 2 \ud83c\udf83] Build the Pyramid!",
-      "visits": 54688605,
-      "playing": 590
+      "visits": 54702308,
+      "playing": 422
     },
     "125723653259639": {
       "universeId": 7204130482,
       "name": "Drill Digging Simulator",
-      "visits": 122067070,
-      "playing": 118
+      "visits": 122072833,
+      "playing": 140
     },
     "509062192": {
       "universeId": 197306872,
@@ -27,19 +27,19 @@
     "7845941294": {
       "universeId": 3036768570,
       "name": "[DT] Reversal Compound",
-      "visits": 1313782,
+      "visits": 1314044,
       "playing": 0
     },
     "885450884": {
       "universeId": 368327886,
       "name": "The Grand Crossing [Border RP]",
-      "visits": 38642697,
-      "playing": 2
+      "visits": 38642870,
+      "playing": 6
     },
     "4475184011": {
       "universeId": 1427426011,
       "name": "[MOVED] Marine Academy",
-      "visits": 474837,
+      "visits": 474838,
       "playing": 0
     },
     "16315665693": {
@@ -51,7 +51,7 @@
     "5361853069": {
       "universeId": 1879297957,
       "name": "\u2744\ufe0f| Aurora's Dam | RAID",
-      "visits": 1549743,
+      "visits": 1549744,
       "playing": 0
     }
   }
