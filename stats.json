@@ -1,45 +1,45 @@
 {
-  "updatedAt": "2026-12-10T08:21:09Z",
+  "updatedAt": "2026-12-11T01:46:43Z",
   "discord": {
-    "memberCount": 18143,
-    "onlineCount": 2633,
-    "updatedAt": "2026-12-10T08:21:09Z"
+    "memberCount": 18102,
+    "onlineCount": 3703,
+    "updatedAt": "2026-12-11T01:46:43Z"
   },
   "games": {
     "123720558354386": {
       "universeId": 10765012427,
       "name": "Build the Pyramid!",
-      "visits": 55009321,
-      "playing": 270
+      "visits": 55028826,
+      "playing": 233
     },
     "125723653259639": {
       "universeId": 7204130482,
       "name": "Drill Digging Simulator",
-      "visits": 122168694,
-      "playing": 59
+      "visits": 122176503,
+      "playing": 35
     },
     "509062192": {
       "universeId": 197306872,
       "name": "Project Realism",
-      "visits": 18469351,
+      "visits": 18469357,
       "playing": 0
     },
     "7845941294": {
       "universeId": 3036768570,
       "name": "[DT] Reversal Compound",
-      "visits": 1317385,
-      "playing": 0
+      "visits": 1317493,
+      "playing": 1
     },
     "885450884": {
       "universeId": 368327886,
       "name": "The Grand Crossing [Border RP]",
-      "visits": 38649621,
-      "playing": 0
+      "visits": 38650081,
+      "playing": 14
     },
     "4475184011": {
       "universeId": 1427426011,
       "name": "[MOVED] Marine Academy",
-      "visits": 474894,
+      "visits": 474895,
       "playing": 0
     },
     "16315665693": {
