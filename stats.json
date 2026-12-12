@@ -1,40 +1,40 @@
 {
-  "updatedAt": "2026-12-11T17:13:01Z",
+  "updatedAt": "2026-12-12T08:48:43Z",
   "discord": {
-    "memberCount": 18078,
-    "onlineCount": 4298,
-    "updatedAt": "2026-12-11T17:13:01Z"
+    "memberCount": 18053,
+    "onlineCount": 3103,
+    "updatedAt": "2026-12-12T08:48:43Z"
   },
   "games": {
     "123720558354386": {
       "universeId": 10765012427,
       "name": "Build the Pyramid!",
-      "visits": 55048395,
-      "playing": 350
+      "visits": 55069484,
+      "playing": 438
     },
     "125723653259639": {
       "universeId": 7204130482,
       "name": "Drill Digging Simulator",
-      "visits": 122184378,
-      "playing": 140
+      "visits": 122193135,
+      "playing": 129
     },
     "509062192": {
       "universeId": 197306872,
       "name": "Project Realism",
-      "visits": 18469372,
+      "visits": 18469377,
       "playing": 0
     },
     "7845941294": {
       "universeId": 3036768570,
       "name": "[DT] Reversal Compound",
-      "visits": 1317556,
+      "visits": 1317764,
       "playing": 0
     },
     "885450884": {
       "universeId": 368327886,
       "name": "The Grand Crossing [Border RP]",
-      "visits": 38650250,
-      "playing": 6
+      "visits": 38650561,
+      "playing": 1
     },
     "4475184011": {
       "universeId": 1427426011,
